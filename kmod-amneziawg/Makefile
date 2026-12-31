@@ -5,11 +5,12 @@ PKG_NAME:=kmod-amneziawg
 PKG_VERSION:=3.1.20261113
 PKG_RELEASE:=1
 
-PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
-PKG_SOURCE_URL:=https://codeload.github.com/amnezia-vpn/amneziawg-linux-kernel-module/tar.gz/v$(PKG_VERSION)?
-PKG_HASH:=8e96e1c19d31eae4d1897cd3655679c167c79ed1bbdd21e5d3efa1391bfc0607
+# TODO: при следующем обновлении убрать -02
+PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION)-02.tar.gz
+PKG_SOURCE_URL:=https://codeload.github.com/amnezia-vpn/amneziawg-linux-kernel-module/tar.gz/v$(PKG_VERSION)-02?
+PKG_HASH:=92cadd8fc7e885a2d34b439e3844f2394ebfc9908a42e11dd993163f3e18d405
 
-PKG_BUILD_DIR:=$(KERNEL_BUILD_DIR)/amneziawg-linux-kernel-module-$(PKG_VERSION)
+PKG_BUILD_DIR:=$(KERNEL_BUILD_DIR)/amneziawg-linux-kernel-module-$(PKG_VERSION)-02
 MAKE_PATH:=src
 
 include $(INCLUDE_DIR)/package.mk
